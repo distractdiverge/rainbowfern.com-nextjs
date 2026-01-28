@@ -13,7 +13,7 @@
     "test:ui": "npx playwright test e2e-tests/ --ui --config ./e2e-tests/playwright.config.ts"
   },
   "dependencies": {
-    "next": "15.4.5",
+    "next": "16.1.5",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
